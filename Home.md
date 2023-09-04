@@ -1,5 +1,4 @@
-
-![Logo](https://github.com/young1the/gochowoo/assets/86599495/28efa57d-4414-4c33-b4a5-3dcf01bfc71d)
+![Logo](https://github.com/young1the/gochowoo/assets/86599495/c2b73cf9-1efa-4b40-8311-89be21479961)
 
 # Welcome to the gochowoo wiki!
 
