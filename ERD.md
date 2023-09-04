@@ -1,1 +1,1 @@
-![db_gochowoo](https://github.com/young1the/gochowoo/assets/136553440/e8129abf-7814-438e-b0fe-2acbeed84b8c)
+![db_gochowoo](https://github.com/young1the/gochowoo/assets/136553440/04494434-633c-40b7-8d7d-dabde186acce)
