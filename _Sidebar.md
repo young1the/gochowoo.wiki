@@ -7,4 +7,4 @@
 - [💵 주문내역](https://github.com/young1the/gochowoo/wiki/%EC%A3%BC%EB%AC%B8%EB%82%B4%EC%97%AD-%EA%B4%80%EB%A0%A8-%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C)
 ## ⚙️ 프로젝트 설정
 - [application.properties](https://github.com/young1the/gochowoo/wiki/application.properties)
-- [sqls](https://github.com/young1the/gochowoo/wiki/SQL)
+- [sql files](https://github.com/young1the/gochowoo/wiki/SQL)
